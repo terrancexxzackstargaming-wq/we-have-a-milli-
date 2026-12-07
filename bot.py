@@ -3690,7 +3690,7 @@ Set the ladder to match your server, e.g.:
 ,ladder messages 1000 @Pics
 ```
 Month-end rank rewards default to your VC tier roles (#1 God $500, #2-3 Boss $150, #4-5 Premium $50).
-Change them with `,ladder rank 2 3 @role $150`. They're given on the 1st (UTC) by total call hours, or run `,ladder award` to do it now.
+# Change them with `,ladder rank 2 3 @role $150`. They're given on the 1st (UTC) by total call hours, or run `,ladder award` to do it now.
 Roles the ladder gives at month end are taken back at the next month end; roles you sold/granted yourself are never touched.
 `,stats` shows a CALL (round) + MSG (phone) badge image for anyone in the top 100 of calls or chat, and the bar under it changes colour:
 #1 gold · #2-3 silver · #4-5 red · #6-10 sky blue · #11-25 purple · #26-50 green · #51-100 slate · 101+ blue (no badge).
