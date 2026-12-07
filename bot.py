@@ -3648,7 +3648,7 @@ worker: python bot.py
 discord.py 2.4+, Python 3.10+. Prefix `,` (change in `.env`).
 
 ## 1. Create the bot
-1. https://discord.com/developers/applications → New Application → Bot → copy the token.
+# 1. https://discord.com/developers/applications → New Application → Bot → copy the token.
 2. Under Bot, turn ON all three **Privileged Gateway Intents** (Presence, Server Members, Message Content).
 3. Invite it with the **Administrator** permission, and drag its role to the TOP of your role list
    (role hierarchy is what lets it ban, jail, strip, and restore).
